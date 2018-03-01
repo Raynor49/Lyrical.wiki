@@ -1,8 +1,8 @@
 # Sample State
 
 {  
- entities: {  
-   tracks: {  
+ **entities**: {  
+   _tracks_: {  
     1: {  
      id: 1,  
      lyrics: "Somebody once told me",  
@@ -19,7 +19,7 @@
      user_id: 7,  
     }  
    },  
-   users: {  
+   _users_: {  
      3: {  
       id: 3,  
       username: "lyricsbuddy",  
@@ -36,7 +36,7 @@
       img_url: "https://t2.lyral/3A%2F%2Fimages.screamus.com%2F37957db513b5237590ebfb8b2d06a046.1000x1000x1.jpg"  
      }  
    },  
-   annotations: {  
+   _annotations_: {  
      1: {  
       id: 1,  
       body: "this part means he was sad",  
@@ -56,7 +56,7 @@
       user_id: 3  
      }  
     }  
-   comments: {  
+   _comments_: {  
      6: {  
       id: 6,  
       body: "this is bad",  
@@ -76,7 +76,7 @@
       user_id: 55  
      }  
     }  
-   upvotes: {  
+   _upvotes_: {  
      1: {  
       id: 1,  
       value: 1,  
@@ -97,16 +97,16 @@
      },  
    }  
  },  
- ui: {  
+ **ui**: {  
   loading: true/false  
  },  
- errors: {  
+ **errors**: {  
   login: ['Incorrect login info'],  
   trackForm: ['Cannot be blank'],  
   annotForm: ['Cannot be blank'],  
   commentForm: ['Cannot be blank']  
  },  
- session: {  
+ **session**: {  
   id: 7,  
   username: "bonhomme",  
   img_url: "https://t2.lyral/3A%2F%2Fimages.brenius.com%2F37957db513b5237590ebfb8b2d06a046.1000x1000x1.jpg"  

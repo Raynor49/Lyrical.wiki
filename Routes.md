@@ -4,7 +4,6 @@
 * /tracks/new
 * /tracks  - track list & homepage?
 * /tracks/:trackId
-* /annotation/:annotationId
 
 # Backend Routes
 ## Users

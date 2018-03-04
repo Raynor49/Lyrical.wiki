@@ -1,8 +1,9 @@
 # Sample State
 
 {  
- _entities_: {  
-   **tracks**: {  
+ _entities_: {                 
+    **tracks**: {               
+
     1: {  
      id: 1,  
      lyrics: "Somebody once told me",  
@@ -17,9 +18,10 @@
      id: 3,  
      lyrics: "I ain't the sharpest tool in the shed",  
      user_id: 7,  
-    }  
-   },  
-   **users**: {  
+    }},               
+  
+   **users**: {                 
+
      3: {  
       id: 3,  
       username: "lyricsbuddy",  
@@ -32,11 +34,11 @@
      }  
      55: {  
       id: 55,  
-      username: "lyricsbuddy",  
+      username: "lyricsbuddy2",  
       img_url: "https://t2.lyral/3A%2F%2Fimages.screamus.com%2F37957db513b5237590ebfb8b2d06a046.1000x1000x1.jpg"  
-     }  
-   },  
-   **annotations**: {  
+     }},  
+   **annotations**: {              
+
      1: {  
       id: 1,  
       body: "this part means he was sad",  
@@ -54,9 +56,9 @@
       body: "I think he likes color blue",  
       track_id: 3,  
       user_id: 3  
-     }  
-    }  
-  **comments**: {  
+     }},  
+  **comments**: {           
+ 
      6: {  
       id: 6,  
       body: "this is bad",  
@@ -74,9 +76,9 @@
       body: "The comment before mine is meh",  
       annotation_id: 4,  
       user_id: 55  
-     }  
-    }  
-   **upvotes**: {  
+     }},    
+   **upvotes**: {        
+
      1: {  
       id: 1,  
       value: 1,  
@@ -94,20 +96,22 @@
       value: 1,  
       annotation_id: 55,  
       user_id: 3  
-     },  
-   }  
+     }}  
  },  
- _ui_: {  
-  loading: true/false  
- },  
+
+ _ui_: {                  
+   loading: true/false  
+ },               
+
  _errors_: {  
   login: ['Incorrect login info'],  
   trackForm: ['Cannot be blank'],  
   annotForm: ['Cannot be blank'],  
   commentForm: ['Cannot be blank']  
- },  
- _session_: {  
-  id: 7,  
+ },            
+
+ _session_: { 
+  id: 7,
   username: "bonhomme",  
   img_url: "https://t2.lyral/3A%2F%2Fimages.brenius.com%2F37957db513b5237590ebfb8b2d06a046.1000x1000x1.jpg"  
  }  

@@ -7,17 +7,23 @@
     1: {  
      id: 1,  
      lyrics: "Somebody once told me",  
-     user_id: 3,  
+     user_id: 3, 
+     annotation_ids: [4, 7],
+     comment_ids: [1,2,3]
     }  
     2: {  
      id: 2,  
      lyrics: "the world is gonna roll me",  
      user_id: 55,  
+     annotation_ids: [8, 3],
+     comment_ids: [5]
     }  
     3: {  
      id: 3,  
      lyrics: "I ain't the sharpest tool in the shed",  
      user_id: 7,  
+     annotation_ids: [],
+     comment_ids: [11,2]
     }},               
   
    **users**: {                 
@@ -43,19 +49,22 @@
       id: 1,  
       body: "this part means he was sad",  
       track_id: 1,  
-      user_id: 55  
+      user_id: 55,
+      comment_ids: []  
      },  
      3: {  
       id: 3,  
       body: "He was happy here",  
       track_id: 2,  
-      user_id: 7  
+      user_id: 7,
+      comment_ids: []
      },  
      4: {  
       id: 4,  
       body: "I think he likes color blue",  
       track_id: 3,  
-      user_id: 3  
+      user_id: 3,
+      comment_ids: []
      }},  
   **comments**: {           
  

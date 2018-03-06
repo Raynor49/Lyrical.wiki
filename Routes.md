@@ -17,16 +17,20 @@
 * **GET** /api/tracks/:id
 
 ## Annotations
-* **GET** /api/tracks/:id/annotations/:id
+* **GET** /api/annotations/:id
 * **POST** /api/tracks/:id
-* **PATCH** /api/tracks/:id/annotations/:id
-* **DELETE** /api/tracks/:id/annotations/:id
+* **PATCH** /api/annotations/:id
+* **DELETE** /api/annotations/:id
 
 ## Comments
-* **GET** /api/tracks/:id/comments/:id
+* **GET** /api/comments/:id
+* **GET** /api/annotations/:id
 * **POST** /api/tracks/:id
-* **PATCH** /api/tracks/:id/comments/:id
-* **DELETE** /api/tracks/:id/comments/:id
+* **POST** /api/annotations/:id
+* **PATCH** /api/comments/:id
+* **PATCH** /api/annotations/:id
+* **DELETE** /api/comments/:id
+* **DELETE** /api/annotations/:id
 
 ## Upvotes
 * ** **POST** /api/tracks/:id/annotations/:id

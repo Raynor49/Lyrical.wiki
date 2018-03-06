@@ -1,6 +1,6 @@
-Welcome to the Genius wiki!
+Welcome to the Lyrical wiki!
 
-#Genius Proposal
+#Lyrical Proposal
 
 [MVP List](https://github.com/Raynor49/Genius/wiki/MVP-List)  
 
